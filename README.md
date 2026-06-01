@@ -2,10 +2,6 @@
 
 Documentação dos meus estudos sobre Git e GitHub, incluindo comandos, conceitos e boas práticas de versionamento.
 
-## Objetivo
-
-Aprender e praticar versionamento de código utilizando Git e GitHub.
-
 ## Conteúdos
 
 - Conceitos básicos
