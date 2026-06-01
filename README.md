@@ -1,16 +1,6 @@
 # Git & GitHub
 
-Documentação dos meus estudos sobre Git e GitHub, incluindo comandos, conceitos e boas práticas de versionamento.
-
-## Conteúdos
-
-- Conceitos básicos
-- Configuração inicial
-- Principais comandos
-- Branches
-- Merge
-- Pull Request
-- Boas práticas
+Repositório criado para registrar meus estudos e comandos básicos de Git e GitHub.
 
 ## Comandos úteis
 
